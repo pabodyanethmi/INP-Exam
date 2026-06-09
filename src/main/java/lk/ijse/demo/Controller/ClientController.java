@@ -234,6 +234,7 @@ public class ClientController {
         if (keyEvent.getCode() == KeyCode.ENTER) {
             sendMSG();
         }
+
     }
 }
 
